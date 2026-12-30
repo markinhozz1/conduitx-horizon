@@ -9,7 +9,7 @@ use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet, VecDeque};
 
 pub const MOD_ID: &str = "conduitx";
-pub const MOD_VERSION: &str = "1.0.0+26.3";
+pub const MOD_VERSION: &str = "1.0.0";
 
 /// Canonical 6 directions matching Minecraft `Direction.get3DDataValue()` order:
 /// Down(0), Up(1), North(2), South(3), West(4), East(5).
