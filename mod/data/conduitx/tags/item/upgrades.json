@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "conduitx:basic_upgrade",
+    "conduitx:improved_upgrade",
+    "conduitx:advanced_upgrade",
+    "conduitx:ultimate_upgrade",
+    "conduitx:infinity_upgrade"
+  ]
+}

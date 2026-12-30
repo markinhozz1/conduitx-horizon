@@ -1,0 +1,12 @@
+id = "conduitx"
+name = "ConduitX"
+version = "1.0.0+26.3"
+description = "Sleek brushed-steel conduits with luminous rings for high-speed item, fluid, energy, and gas logistics."
+authors = ["ConduitX"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "98f52698d8ccfabc80fb626d9c96b319eac0ac0988820c1a6e33142fcef4ad61a7563491731ea4b7533efe6f4e1ca4835375a806ed68cccb7489b2ba73cab5a5"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

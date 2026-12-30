@@ -1,0 +1,15 @@
+{
+  "itemGroup.conduitx": "ConduitX",
+  "item.conduitx.wrench": "Configurador ConduitX",
+  "item.conduitx.filter_destination_tool": "Marcador de Rota",
+  "block.conduitx.item_pipe": "Conduto de Itens",
+  "block.conduitx.fluid_pipe": "Conduto de Fluidos",
+  "block.conduitx.energy_pipe": "Conduto de Energia",
+  "block.conduitx.universal_pipe": "Conduto Universal",
+  "block.conduitx.gas_pipe": "Conduto de G\u00e1s",
+  "item.conduitx.basic_upgrade": "M\u00f3dulo B\u00e1sico",
+  "item.conduitx.improved_upgrade": "M\u00f3dulo Aprimorado",
+  "item.conduitx.advanced_upgrade": "M\u00f3dulo Avan\u00e7ado",
+  "item.conduitx.ultimate_upgrade": "M\u00f3dulo Supremo",
+  "item.conduitx.infinity_upgrade": "M\u00f3dulo Infinito"
+}

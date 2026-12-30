@@ -1,0 +1,15 @@
+{
+  "itemGroup.conduitx": "ConduitX",
+  "item.conduitx.wrench": "ConduitX Configurator",
+  "item.conduitx.filter_destination_tool": "Route Marker",
+  "block.conduitx.item_pipe": "Item Conduit",
+  "block.conduitx.fluid_pipe": "Fluid Conduit",
+  "block.conduitx.energy_pipe": "Energy Conduit",
+  "block.conduitx.universal_pipe": "Universal Conduit",
+  "block.conduitx.gas_pipe": "Gas Conduit",
+  "item.conduitx.basic_upgrade": "Basic Conduit Module",
+  "item.conduitx.improved_upgrade": "Improved Conduit Module",
+  "item.conduitx.advanced_upgrade": "Advanced Conduit Module",
+  "item.conduitx.ultimate_upgrade": "Ultimate Conduit Module",
+  "item.conduitx.infinity_upgrade": "Infinity Conduit Module"
+}

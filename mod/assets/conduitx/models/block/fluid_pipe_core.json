@@ -1,0 +1,7 @@
+{
+  "parent": "conduitx:block/conduit_core",
+  "textures": {
+    "0": "conduitx:block/fluid_pipe",
+    "particle": "conduitx:block/fluid_pipe"
+  }
+}

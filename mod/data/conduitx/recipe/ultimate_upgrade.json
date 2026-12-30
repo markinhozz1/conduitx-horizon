@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NRN",
+    "RUR",
+    "NRN"
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "R": "minecraft:redstone_block",
+    "U": "conduitx:advanced_upgrade"
+  },
+  "result": {
+    "id": "conduitx:ultimate_upgrade",
+    "count": 1
+  }
+}

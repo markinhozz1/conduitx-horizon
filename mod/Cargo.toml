@@ -1,0 +1,17 @@
+[package]
+name = "pipez"
+version = "1.21.1"
+edition = "2024"
+publish = false
+description = "Simple, powerful, and lag-friendly pipes for transferring items, fluids, energy, and gases."
+
+[package.metadata.horizon]
+sdk = "32847fd831fbc510add5a2596e3350a8df2d0790"
+
+[dependencies]
+pipez-core = { path = "../crates/pipez-core", features = ["serde-support"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+
+[workspace]

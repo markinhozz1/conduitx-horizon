@@ -1,0 +1,18 @@
+{
+  "title": "ConduitX",
+  "icon": "conduitx:universal_pipe",
+  "items": [
+    "conduitx:item_pipe",
+    "conduitx:fluid_pipe",
+    "conduitx:energy_pipe",
+    "conduitx:universal_pipe",
+    "conduitx:gas_pipe",
+    "conduitx:basic_upgrade",
+    "conduitx:improved_upgrade",
+    "conduitx:advanced_upgrade",
+    "conduitx:ultimate_upgrade",
+    "conduitx:infinity_upgrade",
+    "conduitx:wrench",
+    "conduitx:filter_destination_tool"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IEF",
+    "MRM",
+    "IEF"
+  ],
+  "key": {
+    "I": "conduitx:item_pipe",
+    "E": "conduitx:energy_pipe",
+    "F": "conduitx:fluid_pipe",
+    "M": "minecraft:iron_ingot",
+    "R": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "conduitx:universal_pipe",
+    "count": 6
+  }
+}
